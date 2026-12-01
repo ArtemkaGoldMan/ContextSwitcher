@@ -46,12 +46,12 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Desktop" Version="12.1.4" />
-    <PackageReference Include="Avalonia.Controls.ColorPicker" Version="12.1.4" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
-    <PackageReference Include="Semi.Avalonia" Version="12.1.0.1" />
-    <PackageReference Include="Semi.Avalonia.ColorPicker" Version="12.1.0.1" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
+    <PackageReference Include="Avalonia.Controls.ColorPicker" Version="12.2.1" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+    <PackageReference Include="Semi.Avalonia" Version="12.1.0.2" />
+    <PackageReference Include="Semi.Avalonia.ColorPicker" Version="12.1.0.2" />
   </ItemGroup>
 
   <ItemGroup>
