@@ -1,6 +1,6 @@
 # Usage statistics
 
-Written every day by [the stats workflow](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/.github/workflows/stats.yml); [what the numbers mean](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/docs/usage-statistics.md). Last run 2026-12-06 (UTC).
+Written every day by [the stats workflow](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/.github/workflows/stats.yml); [what the numbers mean](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/docs/usage-statistics.md). Last run 2026-12-07 (UTC).
 
 ## Downloads
 
@@ -8,9 +8,9 @@ Every download counts, not every person: one person downloading twice is two. Th
 
 | Release | Published | .dmg | .zip |
 | --- | --- | ---: | ---: |
-| v0.7.0 | 2026-11-15 | 4 | 2 |
-| v0.6.8 | 2026-10-21 | 3 | 7 |
-| v0.6.7 | 2026-10-16 | 1 | 3 |
+| v0.7.0 | 2026-11-15 | 5 | 2 |
+| v0.6.8 | 2026-10-21 | 4 | 7 |
+| v0.6.7 | 2026-10-16 | 2 | 3 |
 | v0.6.6 | 2026-10-15 | 1 | 2 |
 | v0.6.5 | 2026-10-15 | 1 | 3 |
 | v0.6.4 | 2026-10-15 | 1 | 1 |
@@ -24,15 +24,15 @@ Every download counts, not every person: one person downloading twice is two. Th
 | v0.3.0 | 2026-10-11 | 1 | 3 |
 | v0.2.0 | 2026-10-10 | 1 | 2 |
 | v0.1.0 | 2026-10-10 | 1 | 2 |
-| **All** | | **22** | **48** |
+| **All** | | **25** | **48** |
 
 Downloads a day (`.dmg` and `.zip`), from one run's totals to the next:
 
 ```mermaid
 xychart-beta
     title "Downloads a day"
-    x-axis ["11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06"]
-    bar [0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 32, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07"]
+    bar [1, 0, 0, 0, 0, 0, 0, 0, 1, 32, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3]
 ```
 
 \* A release came out that day: 11-15 v0.7.0.
@@ -44,7 +44,7 @@ Stars, forks and people watching the repository - the slowest-moving and the mos
 ```mermaid
 xychart-beta
     title "Stars"
-    x-axis ["11-06", "11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06"]
+    x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07"]
     line [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
 ```
 
@@ -55,16 +55,17 @@ Views of the repository's pages on GitHub and the people behind them, a day. Bar
 ```mermaid
 xychart-beta
     title "Visitors a day"
-    x-axis ["11-07", "11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06"]
-    bar [1, 0, 0, 0, 0, 0, 0, 0, 20, 4, 3, 5, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 3, 0, 0, 7, 0, 0]
-    line [1, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 2, 0, 0, 2, 0, 0]
+    x-axis ["11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07"]
+    bar [0, 0, 0, 0, 0, 0, 0, 20, 4, 3, 5, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 3, 0, 0, 7, 0, 0, 0]
+    line [0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 2, 0, 0, 2, 0, 0, 0]
 ```
 
 \* A release came out that day: 11-15 v0.7.0.
 
 | Day | Views | Visitors | Clones |
 | --- | ---: | ---: | ---: |
-| 2026-12-06 | 0 | 0 | 0 |
+| 2026-12-07 | 0 | 0 | 0 |
+| 2026-12-06 | 0 | 0 | 31 |
 | 2026-12-05 | 0 | 0 | 11 |
 | 2026-12-04 | 7 | 2 | 22 |
 | 2026-12-03 | 0 | 0 | 7 |
@@ -93,13 +94,12 @@ xychart-beta
 | 2026-11-10 | 0 | 0 | 2 |
 | 2026-11-09 | 0 | 0 | 9 |
 | 2026-11-08 | 0 | 0 | 12 |
-| 2026-11-07 | 1 | 1 | 4 |
 
 Clones are almost all automated - CI and bots - and say little about people.
 
 ### Where they came from
 
-GitHub's top sites for the 14 days up to 2026-12-06.
+GitHub's top sites for the 14 days up to 2026-12-07.
 
 | Site | Views | Visitors |
 | --- | ---: | ---: |
@@ -108,17 +108,17 @@ GitHub's top sites for the 14 days up to 2026-12-06.
 
 ### What they looked at
 
-GitHub's top pages for the 14 days up to 2026-12-06.
+GitHub's top pages for the 14 days up to 2026-12-07.
 
 | Page | Views | Visitors |
 | --- | ---: | ---: |
-| / | 4 | 4 |
-| /blob/main/docs/windows-plan.md | 2 | 2 |
+| / | 3 | 3 |
 | /actions | 1 | 1 |
-| /blob/main/CLAUDE.md | 1 | 1 |
 | /blob/main/CONTRIBUTING.md | 1 | 1 |
-| /blob/main/docs/configuration.md | 1 | 1 |
 | /blob/main/docs/performance.md | 1 | 1 |
 | /blob/main/docs/release-process.md | 1 | 1 |
-| /blob/main/docs/roadmap.md | 1 | 1 |
-| /blob/main/docs/shortcuts-integration.md | 1 | 1 |
+| /blob/main/docs/usage-statistics.md | 1 | 1 |
+| /blob/main/docs/windows-plan.md | 1 | 1 |
+| /blob/main/docs/windows-port.md | 1 | 1 |
+| /blob/main/src/ContextSwitcher.Core/Contexts/ClosingAppsFollowUp.cs | 1 | 1 |
+| /issues | 1 | 1 |
