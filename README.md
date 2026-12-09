@@ -1,6 +1,6 @@
 # Usage statistics
 
-Written every day by [the stats workflow](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/.github/workflows/stats.yml); [what the numbers mean](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/docs/usage-statistics.md). Last run 2026-12-08 (UTC).
+Written every day by [the stats workflow](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/.github/workflows/stats.yml); [what the numbers mean](https://github.com/ArtemkaGoldMan/ContextSwitcher/blob/main/docs/usage-statistics.md). Last run 2026-12-09 (UTC).
 
 ## Downloads
 
@@ -31,8 +31,8 @@ Downloads a day (`.dmg` and `.zip`), from one run's totals to the next:
 ```mermaid
 xychart-beta
     title "Downloads a day"
-    x-axis ["11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08"]
-    bar [0, 0, 0, 0, 0, 0, 0, 1, 32, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0]
+    x-axis ["11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09"]
+    bar [0, 0, 0, 0, 0, 0, 1, 32, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0]
 ```
 
 \* A release came out that day: 11-15 v0.7.0.
@@ -44,7 +44,7 @@ Stars, forks and people watching the repository - the slowest-moving and the mos
 ```mermaid
 xychart-beta
     title "Stars"
-    x-axis ["11-08", "11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08"]
+    x-axis ["11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09"]
     line [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7]
 ```
 
@@ -55,16 +55,17 @@ Views of the repository's pages on GitHub and the people behind them, a day. Bar
 ```mermaid
 xychart-beta
     title "Visitors a day"
-    x-axis ["11-09", "11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08"]
-    bar [0, 0, 0, 0, 0, 0, 20, 4, 3, 5, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 3, 0, 0, 7, 0, 0, 0, 0]
-    line [0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 2, 0, 0, 2, 0, 0, 0, 0]
+    x-axis ["11-10", "11-11", "11-12", "11-13", "11-14", "11-15*", "11-16", "11-17", "11-18", "11-19", "11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09"]
+    bar [0, 0, 0, 0, 0, 20, 4, 3, 5, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 3, 0, 0, 7, 0, 0, 0, 1, 0]
+    line [0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 1, 0, 7, 0, 0, 0, 4, 1, 0, 0, 1, 2, 0, 0, 2, 0, 0, 0, 1, 0]
 ```
 
 \* A release came out that day: 11-15 v0.7.0.
 
 | Day | Views | Visitors | Clones |
 | --- | ---: | ---: | ---: |
-| 2026-12-08 | 0 | 0 | 0 |
+| 2026-12-09 | 0 | 0 | 0 |
+| 2026-12-08 | 1 | 1 | 17 |
 | 2026-12-07 | 0 | 0 | 9 |
 | 2026-12-06 | 0 | 0 | 31 |
 | 2026-12-05 | 0 | 0 | 11 |
@@ -93,26 +94,25 @@ xychart-beta
 | 2026-11-12 | 0 | 0 | 12 |
 | 2026-11-11 | 0 | 0 | 15 |
 | 2026-11-10 | 0 | 0 | 2 |
-| 2026-11-09 | 0 | 0 | 9 |
 
 Clones are almost all automated - CI and bots - and say little about people.
 
 ### Where they came from
 
-GitHub's top sites for the 14 days up to 2026-12-08.
+GitHub's top sites for the 14 days up to 2026-12-09.
 
 | Site | Views | Visitors |
 | --- | ---: | ---: |
 | Google | 4 | 2 |
-| github.com | 2 | 2 |
+| github.com | 3 | 3 |
 
 ### What they looked at
 
-GitHub's top pages for the 14 days up to 2026-12-08.
+GitHub's top pages for the 14 days up to 2026-12-09.
 
 | Page | Views | Visitors |
 | --- | ---: | ---: |
-| / | 3 | 3 |
+| / | 4 | 4 |
 | /actions | 1 | 1 |
 | /blob/main/CONTRIBUTING.md | 1 | 1 |
 | /blob/main/docs/performance.md | 1 | 1 |
